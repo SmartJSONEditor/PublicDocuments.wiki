@@ -12,4 +12,4 @@ Issue a bug : [Create Ticket](https://bitbucket.org/jendakub/SmartJSONEditor3/is
 
 ## Email
 
-Write an email to : SmartJSONEditor@gmail.com
+Write an email to : smartjsoneditor@gmail.com

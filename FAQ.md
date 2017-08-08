@@ -5,6 +5,6 @@ Swift JSON Editor is not a json text editor, if you need to edit json text pleas
 Always use Project format **.sje** to preserve all information such value transformers or smart objects. **You can easily import several .json files into project or export them back to plain .json text files if needed.**
 
 
-### Why "Swift" JSON Editor 
+### Why "Smart" JSON Editor 
 
-Swift JSON Editor is a successor of popular Cocoa JSON Editor. As Cocoa JSON Editor the name "Cocoa" means that was written using Apple Cocoa Framework, as one of the first Apple AppStore JSON handling apps. Swift JSON Editor takes name from Apple Swift Programming language as is completely written using Swift programming language. 
+Smart JSON Editor is a successor of popular Cocoa JSON Editor. As Cocoa JSON Editor the name "Cocoa" means that was written using Apple Cocoa Framework, as one of the first Apple AppStore JSON handling apps. Smart JSON Editor takes name from Apple Swift Programming language as is completely written using Swift programming language. 

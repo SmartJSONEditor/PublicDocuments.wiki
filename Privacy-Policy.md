@@ -1,8 +1,8 @@
 # BASICS
 
-This privacy policy governs your use of the software application Swift JSON Editor for macOS (the "Application") that were created by Jan Kubny Kubna.
+This privacy policy governs your use of the software application Smart JSON Editor for macOS (the "Application") that were created by Jan Kubny Kubna.
 
-Swift JSON Editor will never sell your data to a third party. All data collected is used to provide functionality or to improve the product.
+Smart JSON Editor will never sell your data to a third party. All data collected is used to provide functionality or to improve the product.
 
 # YOUR PERSONAL DATA
 
@@ -16,7 +16,7 @@ Information about Apple's privacy policy is available here: https://www.apple.co
 
 Your personal data can be deleted by deleting the Application from your Mac or deleting the Application's data using the iCloud Drive functionality (found in your operating systems' Settings).
 
-Additional data may be stored on Mac OS X in the folder: **~/Library/Containers/com.artproweb.SmartJSONEditor** and **~/Library/Group Containers/M5485V448W.com.artproweb.SmartJSONEditor.group**
+Additional data may be stored on Mac OS X in the folder: **~/Library/Containers/com.artproweb.SmartJSONEditor** and **~/Library/Group Containers/M5485V448W.com.artproweb.smartjsoneditor**
 
 # ANALYTICS DATA
 

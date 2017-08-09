@@ -3,7 +3,7 @@ Simple find & replace using string or string regular expression.
 
 ## Source Code
 
-[Github Link](https://github.com/swiftjsoneditor/ValueTransformers/blob/master/ValueTransformer.statictext.js)
+[Github Link](https://github.com/swiftjsoneditor/ValueTransformers/blob/master/ValueTransformer.findandreplace.js)
 
 ```Javascript
 var ValueTransformer = function () {

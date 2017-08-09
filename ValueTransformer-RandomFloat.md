@@ -74,15 +74,9 @@ var ValueTransformer = function () {
         
         // Output
         
-        if (parameters.output[0].enabled == 1) {
-            return inputValue + randomFloat;
-        }
-        if (parameters.output[1].enabled == 1) {
-            return randomFloat;
-        }
-        if (parameters.output[2].enabled == 1) {
-            return randomFloat + inputValue;
-        }
+        if (parameters.output[0].enabled == 1) { return inputValue + randomFloat; }
+        if (parameters.output[1].enabled == 1) { return randomFloat; }
+        if (parameters.output[2].enabled == 1) { return randomFloat + inputValue; }
         return "Error: Invalid parameters";
     };
     

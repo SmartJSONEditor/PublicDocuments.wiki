@@ -1,5 +1,5 @@
 ## Usage
-Generates random image urls using Lorempixel.com web site. 
+Generates random image urls for <http://lorempixel.com/> service.
 
 ## Source Code
 

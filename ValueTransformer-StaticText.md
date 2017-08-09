@@ -5,6 +5,8 @@ To insert fixed value or can be used between 2 or more value transformers like a
 
 ## Source Code
 
+[Github Link](https://github.com/swiftjsoneditor/ValueTransformers/blob/master/ValueTransformer.statictext.js)
+
 ```Javascript
 
 var ValueTransformer = function () {

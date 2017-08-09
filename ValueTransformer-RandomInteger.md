@@ -61,9 +61,7 @@ var ValueTransformer = function () {
         }
         
         var randomInt = randomIntFromInterval(minValue,maxValue);
-        
-	// Output
-        
+                
 	if (parameters.output[0].enabled == 1) { return inputValue + randomInt; }
 	if (parameters.output[1].enabled == 1) { return randomInt; }
 	if (parameters.output[2].enabled == 1) { return randomInt + inputValue; }

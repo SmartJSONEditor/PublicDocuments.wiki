@@ -19,6 +19,7 @@
 | [Random Integer with Range](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomInteger) |
 | [Random Float with Range](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomFloat) |
 | [Number Calculations](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-NumberCalculations) |
+
 ## Boolean
 
 | Name |
@@ -28,13 +29,30 @@
 
 
 ## Images
+
 | Name |
 | --- | 
 | [Lorempixel.com - Fake Image Urls ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-LoremPixel) |
 | [Fakeimg.pl - Fake Image Urls ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Fakeimg.pl) |
 | [Adorable Avatars](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-AdorableAvatars) |
+
 ## Location
-tbd
+
+| Name |
+| --- | 
+| [Random Location with Radius ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomLocationWithRadius) |
+
 ## Encoding
-tbd
+
+| Name |
+| --- | 
+| [Base64 encode ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Base64Encode) |
+
 ## Utilities
+
+| Name |
+| --- | 
+| [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |
+| [Random Date with Range ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomDateWithRange) |
+| [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |
+| [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |

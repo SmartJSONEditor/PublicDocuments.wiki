@@ -11,3 +11,15 @@
 | [Lorem Ipsum](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-LoremIpsum)|
 | [Names & Surnames](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-NamesAndSurnames)|
 | [Countries & States](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-CountriesAndStates)|
+
+## Number
+tbd
+## Boolean
+tbd
+## Images
+tbd
+## Location
+tbd
+## Encoding
+tbd
+## Utilities

@@ -9,3 +9,5 @@
 | [String Case Transforms](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StringTransforms)|
 | [Find and Replace](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-FindAndReplace)|
 | [Lorem Ipsum](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-LoremIpsum)|
+| [Names & Surnames](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-NamesAndSurnames)|
+| [Countries & States](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-CountriesAndStates)|

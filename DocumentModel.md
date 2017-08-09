@@ -2,8 +2,7 @@
 
 DocumentModel class represents a global application context accessed as "DocumentModel" global variable in script context. DocumentModel let you use Swift JSON Editor application internal **helper functions to**
 
-- Retrive Project Nodes
-- Insert new Project Nodes
+- Retrieve Project Nodes
 - Use helper functions for encoding, logging, timestamp etc.
 
 ## Functions

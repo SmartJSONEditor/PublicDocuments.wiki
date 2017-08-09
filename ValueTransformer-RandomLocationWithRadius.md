@@ -22,6 +22,7 @@ var ValueTransformer = function () {
             longitudeDelta: 0.0,
             mapType: 0
         }
+
         var mapParameter = {
             name: "locationMap",
             displayName: "Map Location",
@@ -38,15 +39,11 @@ var ValueTransformer = function () {
             defaultValue: 1000
         };
 
-        var outupsDefaultValues = [{
-            name: "latitude",
-            displayName: "Latitude",
-            enabled: 1
-                                   }, {
-            name: "longitude",
-            displayName: "Longitude",
-            enabled: 0
-                                   }];
+        var outupsDefaultValues = [
+            { name: "latitude",  displayName: "Latitude", enabled: 1 },
+            { name: "longitude", displayName: "Longitude", enabled: 0 }
+        ];
+
         var outputsParameter = {
             name: "output",
             displayName: "Output value of",

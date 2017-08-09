@@ -9,7 +9,7 @@ Generates random location within a radius in meters around center coordinate. In
 var ValueTransformer = function () {
 
     this.displayName = "Random Location with Radius";
-    this.identifier = "com.swiftjsoneditor.valueplugin.icloud.randomlocationwithradius";
+    this.shortDescription = "Generates Latitude or Longitude values around center coordinate with radius in meters. "    
     this.isEditingDisabled = true;
     this.infoUrl = "https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomLocationWithRadius";
 

@@ -64,16 +64,10 @@ var ValueTransformer = function () {
         
 	// Output
         
-	    if (parameters.output[0].enabled == 1) {
-		return inputValue + randomInt;
-	    }
-	    if (parameters.output[1].enabled == 1) {
-		return randomInt;
-	    }
-	    if (parameters.output[2].enabled == 1) {
-		return randomInt + inputValue;
-	    }
-            return "Error: Invalid parameters";
+	if (parameters.output[0].enabled == 1) { return inputValue + randomInt; }
+	if (parameters.output[1].enabled == 1) { return randomInt; }
+	if (parameters.output[2].enabled == 1) { return randomInt + inputValue; }
+        return "Error: Invalid parameters";
     };
     
     function randomIntFromInterval(min,max) {

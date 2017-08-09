@@ -17,7 +17,7 @@ DocumentModel class represents a global application context accessed as "Documen
 | Function | Parameters | Returns | Description |
 | --- | --- | --- | --- |
 | **randomValueDatabase(key)** | String | String | Use to get random value from database. Possible keys are: maleNames,femaleNames,surname,country,countryCode,USState,USStateCode,currencyName,currencyCode,color,loremIpsum |
-| **base64Encode(string) | String | String| Encode string using Base64 algorithm |
+| **base64Encode(string)** | String | String| Encode string using Base64 algorithm |
 
 
 ## Examples

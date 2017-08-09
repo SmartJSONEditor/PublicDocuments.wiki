@@ -1,5 +1,5 @@
 ## Usage
-Generates fake image urls using fakeimg.pl service.
+Generates fake image urls for <https://fakeimg.pl/> service.
 
 ## Source Code
 

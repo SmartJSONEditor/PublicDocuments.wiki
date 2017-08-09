@@ -7,3 +7,4 @@
 | [Tokenized Random Characters](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-TokenizedCharacters) |
 | [Random Values From List](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-TextListRandomValues)|
 | [String Case Transforms](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StringTransforms)|
+| [Find and Replace](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-FindAndReplace)|

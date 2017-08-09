@@ -1,5 +1,5 @@
 ## Usage
-Generates avatar urls using <http://avatars.adorable.io/> service.
+Generates avatar urls for <http://avatars.adorable.io/> service.
 
 ## Source Code
 

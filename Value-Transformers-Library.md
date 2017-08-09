@@ -8,3 +8,4 @@
 | [Random Values From List](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-TextListRandomValues)|
 | [String Case Transforms](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StringTransforms)|
 | [Find and Replace](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-FindAndReplace)|
+| [Lorem Ipsum](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-LoremIpsum)|

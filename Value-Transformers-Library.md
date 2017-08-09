@@ -20,7 +20,13 @@
 | [Random Float with Range](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomFloat) |
 | [Number Calculations](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-NumberCalculations) |
 ## Boolean
-tbd
+
+| Name |
+| --- | 
+| [Random Boolean Value](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomBoolean) |
+| [Bool with Chance](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-BoolWithChance) |
+
+
 ## Images
 tbd
 ## Location

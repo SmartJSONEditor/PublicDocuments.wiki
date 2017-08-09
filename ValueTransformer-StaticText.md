@@ -1,5 +1,3 @@
-### Static Text
-
 ## Usage
 To insert fixed value or can be used between 2 or more value transformers like a static value joiner.
 

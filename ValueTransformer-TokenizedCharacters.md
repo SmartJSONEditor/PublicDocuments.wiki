@@ -1,10 +1,12 @@
+## Usage
+
 Tokenized Character transformer creates random string using tokenized random values. 
 
-#### Example
+### Example
 
-**([^#(0)][#][#])-[#][#][#]-[#][#][#][#]** will produce random sequence as (298)-543-2345 as some random phone number.
+**([^#(0)][#][#])-[#][#][#]-[#][#][#][#]** will produce random sequence as (298)-543-2345 in random phone number display format.
 
-Tokenized characters use a basic token in form of **[some token value]** that will produce 1 single random character.
+Tokenized characters use a basic token in form of **[some token value]** that will produce 1 single random character from defined pool set, user pool or negate pool set.
 
 ## Token
 

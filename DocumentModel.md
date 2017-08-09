@@ -14,3 +14,13 @@ DocumentModel class represents a global application context accessed as "Documen
 
 
 Call DocumentModel global object to invoke helper functions.
+
+## Example
+
+```Javascript
+this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
+    var value = DocumentModel.randomValueDatabase("country");
+    DocumentModel.log(value);
+    return value
+}
+```

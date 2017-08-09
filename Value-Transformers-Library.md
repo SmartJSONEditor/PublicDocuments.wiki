@@ -54,5 +54,5 @@
 | --- | 
 | [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |
 | [Random Date with Range ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomDateWithRange) |
-| [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |
-| [Unix Timestamp ](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-Timestamp) |
+| [Json Path (Pro)](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-JsonPath) |
+| [Random Hex Color](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-HexColor) |

@@ -13,7 +13,12 @@
 | [Countries & States](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-CountriesAndStates)|
 
 ## Number
-tbd
+
+| Name |
+| --- | 
+| [Random Integer with Range](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomInteger) |
+| [Random Float with Range](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-RandomFloat) |
+| [Number Calculations](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-NumberCalculations) |
 ## Boolean
 tbd
 ## Images

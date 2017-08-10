@@ -19,6 +19,8 @@ Remember to use Save and Execute button to:
 
 Smart objects with value nodes will **share single instance of ValueTransformer**. You only use single editable instance on all value nodes in Smart Object.
 
+> You can use value transformers on childs of regular objects, however using smart objects is the most recommended. You are not allowed to add value transformer in multi selection !
+
 Remember :
 - Only single instance is used in Smart Objects.
 - Use Smart objects in Array container for best use as possible.

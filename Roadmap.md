@@ -7,6 +7,7 @@ The main goal of upcoming version is bring Http Requests and scripting API reque
 - Http Requests (Highest Priority)
 - Http Scripted Server (High Priority)
 - More Value Transformers (High)
+- Filtering option in JSON Tree (Currently only select option is enabled)
 
 ## Version 1.0 
 

@@ -1,12 +1,11 @@
-# Value Transformers
-
-For any **String**, **Number**, **Boolean**  json value in Swift Json Editor one or more embedded or user defined value transformers can be appended.
+For any **String**, **Number**, **Boolean**  JSON tree node in Swift Json Editor one or more embedded or user defined value transformers can be appended.
 
 Value transformers let you **temporary override the editor value** to process many kind of customizations like:
 
 - Generating fake testing data
 - Search & replace values
 - Combining values
+- Many other
 
 ### How value transformers work
 

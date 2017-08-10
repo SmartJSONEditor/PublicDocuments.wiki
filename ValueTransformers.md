@@ -7,7 +7,7 @@ Value transformers let you **temporary override the editor value** to process ma
 - Combining values
 - Many other
 
-### How value transformers work
+## How value transformers work
 
 Value transformers is a simple **Javascript code** that interact with Swift Json Editor and passes the converted value back to editor. This **value is generally stored and cached** therefore your transformers in most cases will **execute and cache values for all associated editor value fields** in sigle operation upon editing parameters or code. 
 
@@ -15,7 +15,7 @@ Remember to use Save and Execute button to:
 - Save your modified script text
 - Generate and cache values for all editor fields with associated ValueTransformer.
 
-### Smart Objects
+## Smart Objects
 
 Smart objects with value nodes will **share single instance of ValueTransformer**. You only use single editable instance on all value nodes in Smart Object.
 

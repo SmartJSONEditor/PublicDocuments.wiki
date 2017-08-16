@@ -2,7 +2,7 @@
 
 ### Connection & requests
 
-[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/APIScreen.png]]
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/APIScreenExample.png]]
 
 The main goal of upcoming version is bring Http Requests and scripting API requests functionality.
 

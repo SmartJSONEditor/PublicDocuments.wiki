@@ -2,6 +2,8 @@
 
 ### Connection & requests
 
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/APIScreen.png]]
+
 The main goal of upcoming version is bring Http Requests and scripting API requests functionality.
 
 - Http Requests (Highest Priority)

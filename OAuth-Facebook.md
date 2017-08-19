@@ -1,5 +1,7 @@
 ## Configure Facebook App Settings
 
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Videos/FacebookAuth.png]]
+
 In order to authorize with Facebook, your Facebook application must include allowed domains.
 
 Setup 

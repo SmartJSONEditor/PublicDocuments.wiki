@@ -1,4 +1,17 @@
-TBD
+## Configure Facebook App Settings
+
+In order to authorize with Facebook, your Facebook application must include allowed domains.
+
+Setup 
+Smart JSON Editor needs to be 
+In application settings, define accepted domains in your Facebook app settings.
+
+You must upload a single web page with redirect to : **oauth-smartjsoneditor://oauth-callback/**.
+Specify this page as your **callbackURL**
+
+
+
+
 
 ``` php
 <?php

@@ -11,9 +11,7 @@ In application settings, define accepted domains in your Facebook app settings.
 You must upload a single web page with redirect to : **oauth-smartjsoneditor://oauth-callback/**.
 Specify this page as your **callbackURL**
 
-
-
-
+# Redirect example
 
 ``` php
 <?php

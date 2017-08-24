@@ -23,5 +23,5 @@
 * [JsonNode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/JsonNode)
 
 ## Scripted API
-* [APIGroup](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel)
-* [APIEndpoint](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ProjectNode)
+* [APIGroup](https://github.com/SmartJSONEditor/PublicDocuments/wiki/APIGroup)
+* [APIEndpoint](https://github.com/SmartJSONEditor/PublicDocuments/wiki/APIEndpoint)

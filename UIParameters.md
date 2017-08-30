@@ -6,7 +6,7 @@ Swift JSON Editor has serie of User Interface parameters that you can gather and
 
 | Type | Description| More Info |
 | --- | --- | --- | 
-| [**Bool**](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StaticText)| boolean value input | |
+| [**Bool**](https://github.com/SmartJSONEditor/PublicDocuments/wiki/UIParam-Bool)| boolean value input | |
 | String | textual short input | |
 | Number | numerical input | |
 | Text | text area input ||

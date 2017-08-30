@@ -1,6 +1,7 @@
 # Dictionary UI Parameter
 
 Dictionary parameter is suitable for Key / Value / enabled user values. User can freely create or remove several items.
+> Note, dictionary UI Parameter returns Array of objects, you should filter it by enabled value and create a key:value object
 
 ```javascript
 this.parameters = function () {

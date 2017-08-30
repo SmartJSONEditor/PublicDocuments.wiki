@@ -46,4 +46,4 @@ Interface display name.
 Interface detail text
 
 ### defaultValue
-Array of objects with defined structure: [ {displayName: "DisplayName", value: "Any Javascript Object Value" } ...]
+Array of objects with defined structure: **[** { **displayName**: "DisplayName", **value**: "Any Javascript Object Value" } ...**]**

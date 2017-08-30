@@ -7,7 +7,9 @@ this.parameters = function () {
 
     var defaultValue = [
         { displayName: "Value1", value:0 },
-        { displayName: "Value2", value:"Hello" }
+        { displayName: "Value2", value:"Hello" },
+        { displayName: "Value3", value: {name:"Test", id:12} },
+        { displayName: "Value4", value: [0,1,2,3,4] }
     ]
 	
     var popupUIParameter = { 
@@ -44,4 +46,4 @@ Interface display name.
 Interface detail text
 
 ### defaultValue
-Array of objects with defined structure: [{displayName: "DisplayName", value: "Any Javascript Object Value" } ...]
+Array of objects with defined structure: [ {displayName: "DisplayName", value: "Any Javascript Object Value" } ...]

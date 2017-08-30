@@ -1,4 +1,6 @@
-# String 
+# String UI Parameter
+
+String parameter allows to save and return string value.
 
 ```javascript
 this.parameters = function () {
@@ -20,3 +22,7 @@ this.environments = function (parameters, info) {
 };
 
 ```
+
+All UI parameters are Javascript Objects. 
+
+#

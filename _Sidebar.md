@@ -15,7 +15,7 @@
 
 * [Value Transformers](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformers)
 * [Value Transformers Library](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Value-Transformers-Library)
- 
+* [Interface Parameters](https://github.com/SmartJSONEditor/PublicDocuments/wiki/UIParameters) 
 ## Javascript Classes
 
 * [DocumentModel](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel)

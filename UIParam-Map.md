@@ -32,7 +32,6 @@ this.environments = function (parameters, info) {
     var latitudeDelta = parameters.myMapParam.latitudeDelta;
     var longitudeDelta = parameters.myMapParam.longitudeDelta;
     var mapType = parameters.myMapParam.mapType;
-    DocumentModel.log(stringParameterValue);
 };
 
 ```

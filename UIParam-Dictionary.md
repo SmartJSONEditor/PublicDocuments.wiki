@@ -56,4 +56,4 @@ Interface display name.
 Interface detail text
 
 ### defaultValue
-Array of objects [ { key: "key", value: "value", enabled:true }, ...]
+Array of objects [ { key: "key", value: "value", enabled: true }, ...]

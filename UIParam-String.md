@@ -17,7 +17,7 @@ this.parameters = function () {
 }
     
 this.environments = function (parameters, info) {
-    var stringParameterValue = parameters.myStringParam;
+    var stringParameterValue = parameters.myStringParam; // String value
     DocumentModel.log(stringParameterValue);
 };
 

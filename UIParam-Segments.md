@@ -1,6 +1,6 @@
 # Segments UI Parameter
 
-Segments parameter toggles between single item enabled state. Segments only allows single item being enabled.
+Segments parameter toggles between single item enabled state. Segments only allows single item being enabled. Segments are displayed horizontally and suits well for short options count. (For longer list options use Popup / Options control)
 
 ```javascript
 this.parameters = function () {

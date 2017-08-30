@@ -1,5 +1,7 @@
 # Bool UI Parameter
 
+![](https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/UIParam-Bool.png)
+
 Bool parameter allows to save and return true/false values.
 
 ```javascript

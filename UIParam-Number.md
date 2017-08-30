@@ -39,4 +39,4 @@ Interface detail text
 
 ### defaultValue
 Input any Numeric value as a default value. 
-< Numeric values in JSON notation do not use "" 
+> Numeric values in JSON notation do not use "" 

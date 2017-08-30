@@ -26,7 +26,7 @@ this.parameters = function () {
     
 this.environments = function (parameters, info) {
 
-    // Returns { latitude:8, longitude: -1,latitudeDelta: 0, longitudeDelta: 0, mapType: 0 } object
+    // Returns { latitude: 0.0, longitude: 0.0, latitudeDelta: 0.0, longitudeDelta: 0.0, mapType: 0 } object
     var latitude = parameters.myMapParam.latitude;
     var longitude = parameters.myMapParam.longitude;
     var latitudeDelta = parameters.myMapParam.latitudeDelta;

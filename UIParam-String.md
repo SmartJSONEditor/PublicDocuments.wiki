@@ -25,4 +25,17 @@ this.environments = function (parameters, info) {
 
 All UI parameters are Javascript Objects. 
 
-#
+### name (*Required)
+Name property identifies the parameter name and also returns the value in functions that receives the parameters input. Access the value using the parameters.name property.
+
+### type (*Required)
+String, set the type as "String"
+
+### displayName
+Interface display name.
+
+### description
+Interface detail text
+
+### defaultValue
+Input any String value as a default value. 

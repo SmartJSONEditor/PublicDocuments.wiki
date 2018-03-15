@@ -1,3 +1,31 @@
+## Version 1.4.0
+
+**Http Requests**
+- Tree hierarchy importance for API Groups & Requests
+- API Groups (Development, Staging, Production) for shared variables, headers, parameters
+- API Endpoints (Requests)
+
+**Search**
+- Search within Keys & Values
+- Options to select or filter in tree
+- Recent searches per project node
+
+**Filter**
+- Filter nodes to get better temporal data focus
+- Filter via jsonPath for all items at same level
+- Add / Remove from filtered view
+
+**Bookmarks**
+- Permanently mark JSON nodes for quick navigation
+- Add / Remove bookmarked nodes.
+
+**Webserver**
+- Modify sent headers in JSON responses for better customization
+- Select HTTP version between 1.1 / 2.0
+
+**Bug fixes**
+- Fixed editing crash
+
 ## Version 1.02
 
 - Bug Fixes

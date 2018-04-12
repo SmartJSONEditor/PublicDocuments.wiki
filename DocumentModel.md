@@ -5,11 +5,17 @@ DocumentModel class represents a global application context accessed as "Documen
 - Retrieve Project Nodes
 - Use helper functions for encoding, logging, timestamp etc.
 
-## Functions
+## Logging Functions
 | Function | Parameters | Returns | Description |
 | --- | --- | --- | --- |
-| **log(object)** | Javascript/String/Number | String description | Use to print log information about provided objects |
-| **rootJsonNode(projectNodeID)** | String (project node identifier) or nil | root JSON node associated with project node as [JavascriptJsonNode](SmartJSONEditor-JavascriptJsonNode.md) object | returns root json node of project node |
+| **log(Object)** | Javascript/String/Number | String description | Use to print log information about provided objects, prints to console. |
+| **error(String)** | String | String description | Will popup actively console window immediately and display error message. Use for critical errors as user will be notified immediatelly.|
+
+## Value Transformer Parameter Handling
+| Function | Parameters | Returns | Description |
+| **getUserParameterValue(parameterName)** | String UI Parameter name | user set parameter value of value transformer as String, Number, Array, Object | Use to retrive user set value for Value Transformer parameter |
+| **setUserParameterValue(parameterName, value)** | String, Any | sets value for user parameter | Use to modify or store additional values within Value Transformer |
+
 
 
 ## Value Transformers Helper functions

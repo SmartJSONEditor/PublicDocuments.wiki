@@ -1,9 +1,11 @@
 ## Upcoming Version 1.4.2
-### JSON Path Relative/Absolute value transformers. 
-Suitable for API Responses where you want to temporary override certain JSON Value from API Response. Use Relative JSON Path transformer to override all values in Array of Objects, or Absolute JSON Value Transformer to override just single field
+### JSON Path Relative / Absolute value transformers. 
+Suitable for API Responses where you want to temporary override certain JSON Value from API Response. Use Relative JSON Path transformer to override all values in Array of Objects, or Absolute JSON Value Transformer to override just single field.
 
-Value Transformers have precedence:
-Smart 
+Value Transformers have precedence sorted by importance 
+JSON Path Absolute
+JSON Path Relative
+Smart Object Transformer
 
 ## Upcoming Version 1.x
 

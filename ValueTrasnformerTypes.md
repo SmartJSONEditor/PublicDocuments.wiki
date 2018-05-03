@@ -12,8 +12,12 @@ To create a testing JSON structure, use combination of **Smart Objects + Smart O
 
 **Advantages**:
 - Renaming of Smart Object keys do not break references
-- Transformers are automatically treated as Relative and affects all shared copies automatically.
+- Transformers are automatically treated as Relative and affects all Smart Object shared copies automatically.
 
 > Use mainly with combo of Smart Objects
 
 ## 2. JSON Path Relative (For API Responses)
+
+To fetch API data responses and override all values upon JSON Relative Path, use JSON Path Relative. Use mainly on Arrays of Objects as all structure that has same relative JSON Path will be automatically affected by transformer.
+
+## 3. JSON Path Relative (For API Responses)

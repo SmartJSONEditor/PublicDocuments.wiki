@@ -6,10 +6,9 @@ Smart JSON Editor offers currently 3 types of JSON value generate/transform:
 2. JSON Path Relative (For API Responses)
 3. JSON Path Absolute (For API Responses)
 
-### To create testing data
-To create a testing JSON structure, use combination of **Smart Objects + Smart Objects / Value Value transformer**.
+## 1. Smart Objects / Value
 
-### Smart Objects / Value
+To create a testing JSON structure, use combination of **Smart Objects + Smart Objects / Value Value transformer**.
 
 **Advantages**:
 - Renaming of Smart Object keys do not break references
@@ -17,4 +16,4 @@ To create a testing JSON structure, use combination of **Smart Objects + Smart O
 
 > Use mainly with combo of Smart Objects
 
-###JSON Path Relative (For API Responses)
+## 2. JSON Path Relative (For API Responses)

@@ -1,4 +1,4 @@
-### JSON (String, Number, Bool, Array) Value Transformer types
+## JSON (String, Number, Bool, Array) Value Transformer types
 
 Smart JSON Editor offers currently 3 types of JSON value generate/transform:
 
@@ -6,7 +6,7 @@ Smart JSON Editor offers currently 3 types of JSON value generate/transform:
 2. JSON Path Relative (For API Responses)
 3. JSON Path Absolute (For API Responses)
 
-#### To create testing data
+### To create testing data
 To create a testing JSON structure, use combination of **Smart Objects + Smart Objects / Value Value transformer**.
 
 ### Smart Objects / Value

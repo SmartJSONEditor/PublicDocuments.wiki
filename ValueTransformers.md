@@ -1,4 +1,4 @@
-For any **String**, **Number**, **Boolean**  JSON tree node in Swift Json Editor one or more embedded or user defined value transformers can be appended.
+For any **String**, **Number**, **Boolean**  JSON tree node in Smart Json Editor one or more embedded or user defined value transformers can be appended.
 
 Value transformers let you **temporary override the editor value** to process many kind of customizations like:
 
@@ -9,7 +9,7 @@ Value transformers let you **temporary override the editor value** to process ma
 
 ## How value transformers work
 
-Value transformers is a simple **Javascript code** that interact with Swift Json Editor and passes the converted value back to editor. This **value is generally stored and cached** therefore your transformers in most cases will **execute and cache values for all associated editor value fields** in sigle operation upon editing parameters or code. 
+Value transformers is a simple **Javascript code** that interact with Smart Json Editor and passes the converted value back to editor. This **value is generally stored and cached** therefore your transformers in most cases will **execute and cache values for all associated editor value fields** in single operation upon editing parameters or code. 
 
 Remember to use Save and Execute button to:
 - Save your modified script text

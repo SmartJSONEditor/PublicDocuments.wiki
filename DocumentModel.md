@@ -13,9 +13,9 @@ DocumentModel class represents a global application context accessed as "Documen
 
 ## Value Transformer Parameter Handling
 | Function | Parameters | Returns | Description |
+| --- | --- | --- | ---|
 | **getUserParameterValue(parameterName)** | String UI Parameter name | user set parameter value of value transformer as String, Number, Array, Object | Use to retrive user set value for Value Transformer parameter |
 | **setUserParameterValue(parameterName, value)** | String, Any | sets value for user parameter | Use to modify or store additional values within Value Transformer |
-
 
 
 ## Value Transformers Helper functions
@@ -24,8 +24,8 @@ DocumentModel class represents a global application context accessed as "Documen
 | --- | --- | --- | --- |
 | **randomValueDatabase(key)** | String | String | Use to get random value from database. Possible keys are: maleNames,femaleNames,surname,country,countryCode,USState,USStateCode,currencyName,currencyCode,color,loremIpsum |
 | **base64Encode(string)** | String | String| Encode string using Base64 algorithm |
-|**unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
-|**dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
+| **unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
+| **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
 
 ## Examples
 

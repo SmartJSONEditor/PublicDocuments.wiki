@@ -23,7 +23,7 @@ Token Transformers are computation units that offer high complex computation fun
 Every token transformer can contain several transformers that resolve the final value computing outputs from top to bottom transformer. 
 
 You can also chain transformers that also respect the top -> bottom computation flow.
-[
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenFlow.png]]
 
 
 

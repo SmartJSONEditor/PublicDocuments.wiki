@@ -26,7 +26,7 @@ You can also chain transformers that also respect the top -> bottom computation 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenFlow.png]]
 
 ## Token Chaining
-Many token transformers can chain its sub token transformers via dynamic fields. 
+Many token transformers can chain its sub token transformers via **dynamic fields**. 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenChaining.gif]]
 
 

@@ -29,7 +29,8 @@ You can also chain transformers that also respect the top -> bottom computation 
 Many token transformers can chain its sub token transformers via **dynamic fields**. 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenChaining.gif]]
 
-
-
+## Token Transformers source codes
+You can learn how to create your own token transformer. All available token transformers source code can be found here:
+[[https://github.com/SmartJSONEditor/PublicDocuments/tree/master/Token]]
 
 

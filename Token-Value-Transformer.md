@@ -1,4 +1,4 @@
-### Token Value Transformers
+## Token Value Transformers
 
 Token Transformers are **value calculation containers** that are embedded inside **APIGroup or APIEndpoint or other Token Transformers fields**. 
 
@@ -24,6 +24,11 @@ Every token transformer can contain several transformers that resolve the final 
 
 You can also chain transformers that also respect the top -> bottom computation flow.
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenFlow.png]]
+
+## Token Chaining
+Many token transformers can chain its sub token transformers via dynamic fields. 
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TokenChaining.gif]]
+
 
 
 

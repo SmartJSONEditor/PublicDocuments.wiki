@@ -59,6 +59,7 @@ Project document file (.sjson) are native formats that allows extended informati
 - Minimum file sizes for efficient iCloud storing. (Project Document uses zip compression on text)
 - Performance optimizations, non accessed project nodes are not loaded into memory
 
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/NewDocument.gif]]
 
 ### To create a new Project Document:
 
@@ -76,7 +77,6 @@ Click on New toolbar icon and select New > ...
 Any Project Model can be exported into .json text file. Keep in mind that:
 - Disabled Json Nodes are not exported
 - Value Transformers values are exported
-- 
 
-
-Advantages over  
+Take this note for your advantage during exporting.
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Exporting.gif]]

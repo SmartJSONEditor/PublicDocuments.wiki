@@ -14,5 +14,8 @@ JSON Text Documents (.json) file extension files are very **basic JSON text form
 - Disabled Json Nodes are not exported (Take in your advantage)
 - Value Transformer values are exported
 
+> During editing .json file, you can use Smart Objects, Value Transformers etc, however upon closing the document all extra information is lost as textual json file do not allow any of extended features being saved. Only JSON text is stored in .json file.
+
+> Always preffer using .sjson Project Document files and import JSON Text Files instead of opening them directly. 
 
 

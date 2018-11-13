@@ -25,6 +25,10 @@ Project Node content is represented in Content Panel, Any Project Node type has 
 * **Web View**: Safari web view 
 * **Text View**: plain text read only editor
 
+### Content Editing Panel
+Use this panel to append Value Transformers to selected Json Nodes or edit values in bigger text editing view. You can edit also Json Nodes via Outline cells.
+
+
 # (.**sjson**) versus (.**json**) 
 
 Smart JSON Editor can open and edit 2 document types:

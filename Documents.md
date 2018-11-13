@@ -1,3 +1,3 @@
 # Document Types
 
-## (.**json**) _plain text json file _ versus (.**sjso**n) _Smart JSON Editor project file_
+## (.**json**) versus (.**sjso**n) 

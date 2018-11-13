@@ -5,7 +5,14 @@ JSON Text Documents (.json) file extension files are very **basic JSON text form
 > Smart JSON Editor cannot store extended editing features in .json files as per definition of .json file basic text format
 
 ## When Opening .json files:
-[[
-- Document UI New menu do not offer new Project Node creation (Folder, Model, Note) nodes addition are disabled.
-- 
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/JsonFileEditingDisabled.png]]
+- New Project Node menu is disabled (Folder, Model, Note) nodes addition are disabled.
+- Only single Project Node is created with file name.
+
+## When Saving .json files:
+- Document will be exported as JSON Text file taking in account "Human Readable" settings (not formatted or visually formatted JSON text)
+- Disabled Json Nodes are not exported (Take in your advantage)
+- Value Transformer values are exported
+
+
 

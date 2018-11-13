@@ -25,5 +25,10 @@ Project Node content is represented in Content Panel, Any Project Node type has 
 * **Web View**: Safari web view 
 * **Text View**: plain text read only editor
 
+### Json Node
+Json Node is a item representation of JSON tree structure in Outline view. When Application is referring to Json Node keep in mind that Json Node can be of any type such: Object, Array, Smart Object, Smart Array, String, Number, Null, Boolean
+
+Application often uses export Json Node terminology referring to JSON item type representation in Outline. 
+
 ### Content Editing Panel
 Use this panel to append Value Transformers to selected Json Nodes or edit values in bigger text editing view. You can edit also Json Nodes via Outline cells.

@@ -3,6 +3,9 @@
 * [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
 * * [Document Types](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Documents)
 * * [Basic Editing](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Basic-Editing)
+
+## Support
+
 * [Change Log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Credits)

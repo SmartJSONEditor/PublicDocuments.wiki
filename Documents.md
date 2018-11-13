@@ -1,17 +1,33 @@
-# Document Types
+# (.**sjson**) versus (.**json**) 
 
-# (.**json**) versus (.**sjson**) 
 Smart JSON Editor can open and edit 2 document types:
+
 1. .**sjson** file **Project Document file**
 2. .**json** file **JSON Text file**
 
-Even opening both files will render very similar UI, there are important differences between formats.
+Although opening any file type will render very similar UI, there are important differences between formats.
 
 # (.**sjso**n) Project Document
 
 Smart JSON Editor project file (.sjson) extension file is a **native Smart JSON Editor document type**. 
 Project File (.sjson) are document wrappers folders that contain one or several other associated files.
 Project Document files are main and principal files that allows to handle several JSON Files, Notes, Folders & API Groups & Endpoints.
+
+## Advantages of Project Document
+
+Project document file (.sjson) are native formats that allows extended information being saved that regular .json text files cannot. 
+
+**Project Document Saves**
+- All extended editing features like associated Value Transformers
+- API Groups, Endpoints, Notes, Folders
+- Token Transformers
+- Enabled / Disabled states
+- Bookmarks 
+
+**Project Document Additional Advantages**
+- Minimum file sizes for efficient iCloud storing. (Project Document uses zip compression on text)
+- Performance optimizations, non accessed project nodes are not loaded into memory
+
 
 ## To create a new Project Document:
 

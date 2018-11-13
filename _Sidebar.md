@@ -1,6 +1,7 @@
 ## Getting Started
 
 * [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
+* * [Document User Interface](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Document-User-Interface)
 * * [Document Types](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Documents)
 * * [Basic Editing](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Basic-Editing)
 

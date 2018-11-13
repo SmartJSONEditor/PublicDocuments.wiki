@@ -15,7 +15,7 @@ Project Document files are main and principal files that allows to handle severa
 
 ## Advantages of Project Document
 
-Project document file (.sjson) are native formats that allows extended information being saved that regular .json text files cannot. 
+Project document file (.sjson) are native formats that allows extended information being saved that regular .json text files cannot store.
 
 **Project Document Saves**
 - All extended editing features like associated Value Transformers
@@ -29,14 +29,23 @@ Project document file (.sjson) are native formats that allows extended informati
 - Performance optimizations, non accessed project nodes are not loaded into memory
 
 
-## To create a new Project Document:
+### To create a new Project Document:
 
 Click **New Document** or select **File > New...**
 
-## To import JSON text file(s) into Project Document:
+### To import JSON text file(s) into Project Document:
 
 Click on New toolbar icon and select New > Model from JSON file...
 
+### To create new Project Node (API Group, API Endpoint, Folder, Note)
+
+Click on New toolbar icon and select New > ...
+
+## To Export JSON Text file 
+Any Project Model can be exported into .json text file. Keep in mind that:
+- Disabled Json Nodes are not exported
+- Value Transformers values are exported
+- 
 
 
 Advantages over  

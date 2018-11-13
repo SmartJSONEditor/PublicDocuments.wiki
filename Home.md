@@ -1,12 +1,12 @@
-# Welcome to Swift JSON Editor
+# Welcome to Smart JSON Editor
 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Document-promo-01.png]]
 
-Thank you for downloading the application from Apple AppStore. Swift JSON Editor is advanced JSON Tree developer tool.
+Thank you for downloading the application from Apple AppStore. Smart JSON Editor is advanced JSON Tree developer tool.
 
 ## Developer Tool
 
-Swift JSON Editor is a **developer tool** that manages **JSON Trees** in a project format. Application offers advanced features that should help any mobile or web developer with common tasks such:
+Smart JSON Editor is a **developer tool** that manages **JSON Trees** in a project format. Application offers advanced features that should help any mobile or web developer with common tasks such:
 
 - Creating testing JSON structures.
 - Generating Fake data.
@@ -14,7 +14,7 @@ Swift JSON Editor is a **developer tool** that manages **JSON Trees** in a proje
 - Accessing JSON via embedded HTTP server with live data.
 - Fetching API Requests via API Groups & Endpoints
 
-> Do not misunderstood Swift JSON editor for a JSON text editor. If you need to edit thousands of JSON text, plain text edit application is more suitable.
+> Do not misunderstood Smart JSON editor for a JSON text editor. If you need to edit thousands of JSON text, plain text edit application is more suitable.
  
 ## Features
 

@@ -12,6 +12,7 @@ Swift JSON Editor is a **developer tool** that manages **JSON Trees** in a proje
 - Generating Fake data.
 - Modifying existing JSON structure using value transformers.
 - Accessing JSON via embedded HTTP server with live data.
+- Fetching API Requests via API Groups & Endpoints
 
 > Do not misunderstood Swift JSON editor for a JSON text editor. If you need to edit thousands of JSON text, plain text edit application is more suitable.
  
@@ -23,15 +24,15 @@ Some of most features features that you can use in development.
 
 <img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SmartObjects_sje.png" align="left"  width="208"></br>
 
-- Save and handle several JSON trees in a project format. Use Folders to group your project models.
+- Save and handle several JSON trees in a project format (.sjson) file extension. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
-- Save your most used trees back to iCloud in form of a Private Library (Pro version)
+- Save your most used trees back to iCloud in form of a Private Library, or import from Public library (Pro version)
 
 ### Smart Objects
 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Videos/SmartObjects.gif]]
 
-- **Smart Object** & **Smart Array** maintains **key name, key order** during editing. No need for renaming or rearranging, all happens in synch.
+- **Smart Object** & **Smart Array** copies maintains **key name, key order** during editing. No need for renaming or rearranging, all happens in synchronization.
 - Deleting, Adding renaming child nodes is reflected in all shared copies.
 - Smart Objects child nodes String, Number, Bool uses **Value Transformers**. Value Transformers are shared between all instances of Smart Object children.
 > Duplicate Smart Objects or Smart Arrays to create copies of same identity. 
@@ -45,7 +46,7 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 - Use preferably together with Smart Objects to share value transformer instance between all copies.
 - Smart Array will generate values for all its array elements.
 
-> Create your own value transformer coding simple javascript class. Get Pro version to unlock included value transformers.
+> Create your own value transformer coding simple javascript class.
 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/ValueTransformer-quickScript.png]]
 
@@ -53,7 +54,7 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Videos/Webserver.gif]]
 
-Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. 
+Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. Do not embed or fetch static .json files, just use the URL and fetch dynamically directly from Smart JSON Editor.
 
 ### JSON Path
 
@@ -67,3 +68,14 @@ Quick looks is a quick preview of value in JSON tree. Quick look will preview:
 
 - Http pages
 - Links to images
+
+### API Groups & Endpoints
+
+Create your testing environment and use your own API or any of public APIs. 
+API Groups allows you to define: URL paths, shared headers, URL parameters or body that all child inherit.
+API Endpoints fetch JSON / Web / Text responses and create project nodes for every fetch.
+
+### API Token Transformers
+
+Any dynamic value enabled API field can receive a token transformer, a dynamically computed value. Use many of included Token Transformers such : JSON Path, JSON Selection, Crypto, Encoding to compose dynamic values and chain API Requests.
+

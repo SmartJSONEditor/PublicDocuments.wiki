@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
-** [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
+* * [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
 * [Change Log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Credits)

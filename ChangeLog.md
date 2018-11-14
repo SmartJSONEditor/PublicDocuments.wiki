@@ -1,3 +1,20 @@
+## Version 1.4.5
+**JSON Text Preview**
+- Added JSON Text preview for users that prefer textual representation
+- Switch to Text View / Outline View (App remembers your selection)
+- Toggle human readable (Formatted representation)
+- Toggle Highlighted (Slower to render) with colored scheme text 
+
+**Token Transformers**
+- Bring real dynamism in API Groups & Endpoints fields 
+- Use included or code your own Token Transformer
+- Chain token transformers in fields 
+- Many value selection transformers and JSON Path transformers in order to chain requests
+
+**Settings**
+- New toggle with selection of Auto expand option for API Endpoints trees
+
+
 ## Version 1.4.0
 
 **Http Requests**

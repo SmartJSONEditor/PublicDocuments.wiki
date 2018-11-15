@@ -6,7 +6,7 @@ JSON Text Documents (.json) file extension files are very **basic JSON text form
 
 ## When Opening .json files:
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/JsonFileEditingDisabled.png]]
-- New Project Node menu is disabled (Folder, Model, Note) nodes addition are disabled.
+- New Project Node menu is disabled (Folder, Model, Note) nodes addition are disabled. JSON Text file do not allow multiple root objects
 - Only single Project Node is created with file name.
 
 ## When Saving .json files:

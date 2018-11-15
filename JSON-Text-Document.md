@@ -10,6 +10,7 @@ JSON Text Documents (.json) file extension files are very **basic JSON text form
 - Only single Project Node is created with file name.
 
 ## When Saving .json files:
+![Saving](https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SavingJSONTextFiles.png)
 - Document will be exported as JSON Text file taking in account "Human Readable" settings (not formatted or visually formatted JSON text)
 - Disabled Json Nodes are not exported (Take in your advantage)
 - Value Transformer values are exported

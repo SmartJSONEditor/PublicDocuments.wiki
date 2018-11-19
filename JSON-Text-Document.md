@@ -7,6 +7,8 @@ JSON Text Documents (.json) file extension files are very **basic JSON text form
 - New Project Node menu is disabled (Folder, Model, Note) nodes addition are disabled. JSON Text file do not allow multiple root objects
 - Only single Project Node is created with file name.
 
+> You are not allowed to use API Groups, Folders or any Project nodes as JSON Text file specification do not allow it.
+
 ## When Saving .json files:
 ![Saving](https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SavingJSONTextFiles.png)
 - Document will be exported as JSON Text file taking in account "Human Readable" settings (not formatted or visually formatted JSON text)

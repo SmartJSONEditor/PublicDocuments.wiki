@@ -23,7 +23,7 @@ Some of most features features that you can use in development.
 ### Project Structure
 
 <img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SmartObjects_sje.png" align="left"  width="208"></br>
-
+Application handles 2 types of documents: Project Document (.sjson) & JSON Text document (.json). 
 - Save and handle several JSON trees in a project format (.sjson) file extension. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
 - Save your most used trees back to iCloud in form of a Private Library, or import from Public library (Pro version)

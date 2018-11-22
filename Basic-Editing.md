@@ -6,7 +6,7 @@ Upon opening [Project Document](https://github.com/SmartJSONEditor/PublicDocumen
 
 Document content is displayed in Outline view representing the JSON definition in a tree. 
 
-# Editing JSON Keys and Values in Outline\
+# Editing JSON Keys and Values in Outline
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Editing-OutlineView.gif]]
 
 # Editing JSON Keys and Values in Content Editing panel

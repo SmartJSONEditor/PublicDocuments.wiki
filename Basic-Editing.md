@@ -1,7 +1,7 @@
 # Editing JSON Tree in Outline view
 Upon opening [Project Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Project-Document) or [JSON Text Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/JSON-Text-Document), your document content will be displayed by default in Outline View.
 
-<img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SmartObjects_sje.png" align="left"  width="200"><img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/SmartObjects_sje.png" align="left"  width="200">
+<img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/ProjectDocument.png" align="left"  width="340"><img src="https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/TextDocument.png" align="right"  width="340">
 
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Placeholder.png]]
 

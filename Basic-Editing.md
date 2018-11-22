@@ -14,6 +14,8 @@ Document content is displayed in Outline view representing the JSON definition i
 
 # Drag & Drop
 [[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Drag-Drop-01.gif]]
+[[https://github.com/SmartJSONEditor/PublicDocuments/blob/master/Images/Drag-Drop-02.gif]]
+
 # Reordering
 
 # Exporting to JSON Text File

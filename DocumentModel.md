@@ -35,4 +35,13 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
 | **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
 
+## Json Path
+
+| Function | Parameters | Returns | Description |
+| --- | --- | --- | --- |
+| **jsonPath(projectNodeId, jsonPath, javascriptContainers)** | String, String, Bool | String | Get JsonPath value for projectNode via projectID and jsonPath defined string. Set true to return  |
+| **base64Encode(string)** | String | String| Encode string using Base64 algorithm |
+| **unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
+| **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
+
 ## Examples

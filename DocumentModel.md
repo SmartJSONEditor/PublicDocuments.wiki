@@ -9,7 +9,15 @@ DocumentModel class represents a global application context accessed as "Documen
 | Function | Parameters | Returns | Description |
 | --- | --- | --- | --- |
 | **log(Object)** | Javascript/String/Number | String description | Use to print log information about provided objects, prints to console. |
-| **error(String)** | String | String description | Will popup actively console window immediately and display error message. Use for critical errors as user will be notified immediatelly.|
+| **error(String)** | String | String description | Will popup actively console window immediately and display error message. Use for critical errors as user will be notified immediately.|
+
+```Javascript
+this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
+    var value = DocumentModel.randomValueDatabase("country");
+    DocumentModel.log(value);
+    return value
+}
+```
 
 ## Value Transformer Parameter Handling
 | Function | Parameters | Returns | Description |
@@ -28,11 +36,3 @@ DocumentModel class represents a global application context accessed as "Documen
 | **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
 
 ## Examples
-
-```Javascript
-this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
-    var value = DocumentModel.randomValueDatabase("country");
-    DocumentModel.log(value);
-    return value
-}
-```

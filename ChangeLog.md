@@ -1,3 +1,14 @@
+## Version 1.4.6 (Not Released Yet)
+**JSON Outline**
+- Added New Icon set "Simple" for more distinctive Object vs Array icons
+- Added ability to increase font size of outline table(+2, +4, +8) font size
+
+**Token Transformers**
+- Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens) 
+- Added Utilities > **Strings Components Order** transformer, to reorder-reJoin alphabetically component separated by separator string
+- Added Request > **Parameter List** transformer to dynamically fetch Requests (Headers, URL, Method, Parameters, Variables and more) in a list compositions with optional Ordering & URL Encoding for values.
+
+
 ## Version 1.4.5
 **JSON Text Preview**
 - Added JSON Text preview for users that prefer textual representation

@@ -4,9 +4,15 @@
 - Added ability to increase font size of outline table(+2, +4, +8) font size
 
 **Token Transformers**
-- Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens) 
+- Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens)
+- Ability to toggle (Cache Value during HTTP Request) for token transformers to cache computed values during httpRequest, used to compute single time and cache transformers such timestamps and nonce strings insted of recomputing every time they are accessed. 
+
+**New Token Transformers**
 - Added Utilities > **Strings Components Order** transformer, to reorder-reJoin alphabetically component separated by separator string
 - Added Request > **Parameter List** transformer to dynamically fetch Requests (Headers, URL, Method, Parameters, Variables and more) in a list compositions with optional Ordering & URL Encoding for values.
+- Added Crypto > **HMAC key Hashing** transformer 
+- Added Response > **WebView URL Parameter** transformer to extract url parameters such oauth tokens from webViews
+- Added Response > **Process Response** transformer to quickly code and extract text information from text/webViews
 
 
 ## Version 1.4.5

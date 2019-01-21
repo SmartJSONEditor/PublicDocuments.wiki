@@ -6,10 +6,9 @@ DocumentModel class represents a global application context accessed as "Documen
 - Use helper functions for encoding, logging, timestamp etc.
 
 ## Logging Functions
-| Function | Parameters | Returns | Description |
-| --- | --- | --- | --- |
-| **log(Object)** | Javascript/String/Number | String description | Use to print log information about provided objects, prints to console. |
-| **error(String)** | String | String description | Will popup actively console window immediately and display error message. Use for critical errors as user will be notified immediately.|
+| Function | Description |
+| --- |  --- |
+| **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StaticText)**  | Use to print log information about provided objects, prints to console. |
 
 ```Javascript
 this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {

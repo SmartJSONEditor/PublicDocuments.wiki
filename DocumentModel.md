@@ -26,12 +26,6 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **[setUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.setUserParameterValue)**  | Store custom parameter value |
 | **[removeUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.removeUserParameterValue)**  | Clean up and remove user stored parameter value |
 
-
-## Value Transformers Helper functions
-| Function | Description |
-| --- |  --- |
-| **[randomValueDatabase](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.randomValueDatabase)**  | Retrive randomized value of different type such random country, name etc. |
-
 ## Hashing & Encoding
 | Function | Description |
 | --- |  --- |
@@ -39,3 +33,8 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **[base64Decode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.base64Decode)**  | Decode string from base64 encoded string |
 | **[urlEncode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.urlEncode)**  | URL encode string value |
 | **[urlDecode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.urlDecode)**  | URL decode string value |
+
+## Helper functions
+| Function | Description |
+| --- |  --- |
+| **[randomValueDatabase](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.randomValueDatabase)**  | Retrive randomized value of different type such random country, name etc. |

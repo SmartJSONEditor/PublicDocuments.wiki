@@ -24,7 +24,7 @@
 * [Interface Parameters](https://github.com/SmartJSONEditor/PublicDocuments/wiki/UIParameters) 
 * [Token Transformers](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Token-Value-Transformer)
 * [Token Transformers Library](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Token-Value-Transformers-library)
-## Javascript Classes
+## Scripting Classes
 
 * [DocumentModel](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel)
 * [ProjectNode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ProjectNode)

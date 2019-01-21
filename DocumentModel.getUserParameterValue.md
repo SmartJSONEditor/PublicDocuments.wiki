@@ -1,4 +1,4 @@
-## DocumentModel.log(object)
+## DocumentModel. getUserParameterValue(parameterName)
 ### Parameters
 | # | Type | Description |
 | --- | --- | --- |

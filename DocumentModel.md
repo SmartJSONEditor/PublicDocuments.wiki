@@ -37,6 +37,11 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **[getHMACHash](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getHMACHash)** | Get key encrypted hash value such HMAC-MD5, HMAC-SHA1, HMAC-SHA256, HMAC-SHA512 etc |
 | **[getNonce](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getNonce)** | Get random nonce string |
 
+## Project Inspection
+| Function | Description |
+| --- |  --- |
+| **[getProjectIdList](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getProjectIdList)**  | Retrive project ID Array that is used as a identification parameter in other functions. |
+
 
 ## Helper functions
 | Function | Description |

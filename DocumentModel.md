@@ -5,11 +5,6 @@ DocumentModel class represents a global application context accessed as "Documen
 - Retrieve Project Nodes
 - Use helper functions for encoding, logging, timestamp etc.
 
-## Logging Functions
-| Function | Description |
-| --- |  --- |
-| **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
-
 ```Javascript
 this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
     var value = DocumentModel.randomValueDatabase("country");
@@ -17,6 +12,14 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
     return value
 }
 ```
+
+## Logging Functions
+| Function | Description |
+| --- |  --- |
+| **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
+| **[error](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.error)**  | Opens console window and prints passed error text. |
+
+
 
 ## Value Transformer Parameter Handling
 | Function | Parameters | Returns | Description |

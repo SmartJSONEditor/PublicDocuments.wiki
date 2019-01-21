@@ -1,11 +1,11 @@
 ### Parameters
 | # | Type | Description |
 | --- | --- | --- |
-| 1 | Any | Any console log printable object, String, Number, Object, Array, ProjectNode, JsonNode |
+| 1 | String | Error text |
 
 ### Return Value
 
-None, Function will print object information into open console window. In contrast to log, error function will actively open console window if it is not displayed yet.
+None, Function will actively open console window and display error text.
 
 #### Example
 ```Javascript

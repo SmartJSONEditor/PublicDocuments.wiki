@@ -37,3 +37,5 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | --- |  --- |
 | **[base64Encode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.base64Encode)**  | Encode text in base64 format |
 | **[base64Decode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.base64Decode)**  | Decode string from base64 encoded string |
+| **[urlEncode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.urlEncode)**  | URL encode string value |
+| **[urlDecode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.urlDecode)**  | URL decode string value |

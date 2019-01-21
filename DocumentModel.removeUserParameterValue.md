@@ -1,4 +1,4 @@
-TBD## DocumentModel.removeUserParameterValue(parameterName)
+## DocumentModel.removeUserParameterValue(parameterName)
 ### Parameters
 | # | Type | Description |
 | --- | --- | --- |

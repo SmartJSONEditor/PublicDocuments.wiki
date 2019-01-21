@@ -12,7 +12,6 @@
 * [Privacy Policy](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Credits)
 * [Support](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Support)
-* [Roadmap](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Roadmap)
 
 ## Json Path
 

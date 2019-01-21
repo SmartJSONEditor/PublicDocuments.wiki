@@ -35,6 +35,8 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **[urlDecode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.urlDecode)**  | URL decode string value |
 | **[getHash](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getHash)**  | Get hash value  such md2, md5, sha1, sha512 etc |
 | **[getHMACHash](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getHMACHash)** | Get key encrypted hash value such HMAC-MD5, HMAC-SHA1, HMAC-SHA256, HMAC-SHA512 etc |
+| **[getNonce](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getNonce)** | Get random nonce string |
+
 
 ## Helper functions
 | Function | Description |

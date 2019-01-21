@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | 1 | String | database type |
 
-Possible databaseTypes:
+Possible database types:
 - maleNames
 - femaleNames
 - surname

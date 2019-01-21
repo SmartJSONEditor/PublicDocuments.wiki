@@ -24,11 +24,7 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | --- |  --- |
 | **[getUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getUserParameterValue)**  | Retrive custom stored parameter value |
 | **[setUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.setUserParameterValue)**  | Store custom parameter value |
-
-| Function | Parameters | Returns | Description |
-| --- | --- | --- | ---|
-| **getUserParameterValue(parameterName)** | String UI Parameter name | user set parameter value of value transformer as String, Number, Array, Object | Use to retrive user set value for Value Transformer parameter |
-| **setUserParameterValue(parameterName, value)** | String, Any | sets value for user parameter | Use to modify or store additional values within Value Transformer |
+| **[removeUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.removeUserParameterValue)**  | Clean up and remove user stored parameter value |
 
 
 ## Value Transformers Helper functions

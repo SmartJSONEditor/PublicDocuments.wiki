@@ -41,6 +41,12 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | Function | Description |
 | --- |  --- |
 | **[getProjectIdList](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getProjectIdList)**  | Retrive project ID Array that is used as a identification parameter in other functions. |
+| **[getWebViewURLString](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getWebViewURLString)**  | Retrive project ID identified response webView full URL string |
+| **[getWebViewURLParameters](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getWebViewURLParameters)**  | Retrive project ID identified response webView URL parameter |
+| **[getResponseString](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getResponseString)**  | Retrive project ID identified response string (JSON encoded text, simple text or html text) |
+
+
+
 
 
 ## Helper functions

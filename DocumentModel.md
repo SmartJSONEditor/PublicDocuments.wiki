@@ -28,25 +28,12 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 
 
 ## Value Transformers Helper functions
-
 | Function | Description |
 | --- |  --- |
-| **[randomValueDatabase](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.randomValueDatabase)**  | Retrive randomized value of different type |
+| **[randomValueDatabase](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.randomValueDatabase)**  | Retrive randomized value of different type such random country, name etc. |
 
-| Function | Parameters | Returns | Description |
-| --- | --- | --- | --- |
-| **randomValueDatabase(key)** | String | String | Use to get random value from database. Possible keys are: maleNames,femaleNames,surname,country,countryCode,USState,USStateCode,currencyName,currencyCode,color,loremIpsum |
-| **base64Encode(string)** | String | String| Encode string using Base64 algorithm |
-| **unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
-| **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
-
-## Json Path
-
-| Function | Parameters | Returns | Description |
-| --- | --- | --- | --- |
-| **jsonPath(projectNodeId, jsonPath, javascriptContainers)** | String, String, Bool | String | Get JsonPath value for projectNode via projectID and jsonPath defined string. Set true to return  |
-| **base64Encode(string)** | String | String| Encode string using Base64 algorithm |
-| **unixTimestamp()** | None | Double| Returns the definition of swift Date() timestamp from 1970 |
-| **dateTimeString(format,double)** | String,Double|String|use to convert timestamp double value with DateFormatter format |
-
-## Examples
+## Hashing & Encoding
+| Function | Description |
+| --- |  --- |
+| **[base64Encode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.base64Encode)**  | Encode text in base64 format |
+| **[base64Decode](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.base64Decode)**  | Decode string from base64 encoded string |

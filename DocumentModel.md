@@ -8,7 +8,7 @@ DocumentModel class represents a global application context accessed as "Documen
 ## Logging Functions
 | Function | Description |
 | --- |  --- |
-| **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ValueTransformer-StaticText)**  | Use to print log information about provided objects, prints to console. |
+| **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
 
 ```Javascript
 this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {

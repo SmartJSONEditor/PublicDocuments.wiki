@@ -4,10 +4,21 @@
 | --- | --- | --- |
 | 1 | String | database type |
 
-Possible databaseTypes: maleNames, femaleNames, surname, country, countryCode, USState, USStateCode, currencyName, currencyCode,color,loremIpsum
+Possible databaseTypes:
+- maleNames
+- femaleNames
+- surname
+- country
+- countryCode
+- USState
+- USStateCode
+- currencyName
+- currencyCode
+- color
+- loremIpsum
 
 ### Return Value
-None
+Randomly selected value
 
 #### Example
 ```Javascript

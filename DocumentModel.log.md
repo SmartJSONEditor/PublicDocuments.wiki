@@ -1,6 +1,12 @@
 ## DocumentModel.log(object)
-### log
-Function will print object information into open console window.
+### Parameters
+| # | Type | Description |
+| --- | --- | --- |
+| 1 | Any | Any console log printable object, String, Number, Object, Array, ProjectNode, JsonNode |
+
+### Return Value
+
+None, Function will print object information into open console window.
 
 #### Example
 ```Javascript

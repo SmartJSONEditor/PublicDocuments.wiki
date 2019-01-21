@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | 1 | String | database type |
 
-
+Possible databaseTypes: maleNames, femaleNames, surname, country, countryCode, USState, USStateCode, currencyName, currencyCode,color,loremIpsum
 
 ### Return Value
 None
@@ -27,8 +27,8 @@ var ValueTransformer = function () {
     };
     
     this.transform = function (inputValue, parameters, userInfo) {
-        DocumentModel.removeUserParameterValue("cachedTextValue");
-        return inputValue;
+        let randomCountry = DocumentModel.randomValueDatabase("country");
+        return randomCountry;
     };
 }
 

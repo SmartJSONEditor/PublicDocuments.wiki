@@ -1,12 +1,12 @@
-## DocumentModel.log(object)
+## DocumentModel.setUserParameterValue(parameterName, value)
 ### Parameters
 | # | Type | Description |
 | --- | --- | --- |
-| 1 | Any | Any console log printable object, String, Number, Object, Array, ProjectNode, JsonNode |
+| 1 | String | parameter name |
+| 2 | Any | parameter value to store |
 
 ### Return Value
-
-None, Function will print object information into open console window.
+None
 
 #### Example
 ```Javascript
@@ -26,7 +26,7 @@ var ValueTransformer = function () {
     };
     
     this.transform = function (inputValue, parameters, userInfo) {
-        DocumentModel.log("Example Log text");
+        DocumentModel.setUserParameterValue("cachedTextValue", "This is the value");
         return inputValue;
     };
 }

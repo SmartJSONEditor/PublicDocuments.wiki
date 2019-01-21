@@ -19,9 +19,12 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 | **[log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
 | **[error](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.error)**  | Opens console window and prints passed error text. |
 
+## Token Transformer Parameter Handling
+| Function | Description |
+| --- |  --- |
+| **[getUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
+| **[error](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.error)**  | Opens console window and prints passed error text. |
 
-
-## Value Transformer Parameter Handling
 | Function | Parameters | Returns | Description |
 | --- | --- | --- | ---|
 | **getUserParameterValue(parameterName)** | String UI Parameter name | user set parameter value of value transformer as String, Number, Array, Object | Use to retrive user set value for Value Transformer parameter |

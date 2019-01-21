@@ -22,8 +22,8 @@ this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) 
 ## Token Transformer Parameter Handling
 | Function | Description |
 | --- |  --- |
-| **[getUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.log)**  | Use to print log information about provided objects, prints to console. |
-| **[error](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.error)**  | Opens console window and prints passed error text. |
+| **[getUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.getUserParameterValue)**  | Retrive custom stored parameter value |
+| **[setUserParameterValue](https://github.com/SmartJSONEditor/PublicDocuments/wiki/DocumentModel.setUserParameterValue)**  | Store custom parameter value |
 
 | Function | Parameters | Returns | Description |
 | --- | --- | --- | ---|

@@ -4,7 +4,7 @@
 - Added ability to increase font size of outline table(+2, +4, +8) font size
 
 **Filtering**
-- Added option to re apply last used filter 10 items history (Global) and (ProjectNode) ...
+- Added option to re apply last used filters. Global and Project Node relative 10 history items added into Filter menu.
 
 **Token Transformers**
 - Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens)

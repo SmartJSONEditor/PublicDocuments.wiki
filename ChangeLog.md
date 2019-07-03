@@ -26,6 +26,8 @@
 - Added Response > **WebView URL Parameter** transformer to extract url parameters such oauth tokens from webViews
 - Added Response > **Process Response** transformer to quickly code and extract text information from text/webViews
 
+**Additionally**
+- You can double click on Project node image to force switch selection on editing panel of already selected project node.
 
 ## Version 1.4.5
 **JSON Text Preview**

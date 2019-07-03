@@ -2,6 +2,8 @@
 
 **Export to embedded .json file upon saving toggle**
 - Any model node can be rendered and stored in document container as {project identifier}.json file upon save action. This allows more dynamic SwiftUI previews being all stored in single document and referenced in Xcode Project allowing to use value transformers to dynamically change SwiftUI previews. Just store Single document inside Xcode project and reference single .json files via document container folder.
+- Added toggle to Export to .json file on models
+- Added Reveal in Finder button
 
 **JSON Outline**
 - Added New Icon set "Simple" for more distinctive Object vs Array icons

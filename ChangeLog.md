@@ -6,6 +6,9 @@
 **Filtering**
 - Added option to re apply last used filters. Global and Project Node relative 10 history items added into Filter menu.
 
+*Value Transformers**
+- Added UUID generator
+
 **Token Transformers**
 - Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens)
 - Ability to toggle (Cache Value during HTTP Request) for token transformers to cache computed values during httpRequest, used to compute single time and cache transformers such timestamps and nonce strings insted of recomputing every time they are accessed. 

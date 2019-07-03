@@ -6,7 +6,7 @@
 **Filtering**
 - Added option to re apply last used filters. Global and Project Node relative 10 history items added into Filter menu.
 
-*Value Transformers**
+**Value Transformers**
 - Added UUID generator
 
 **Token Transformers**

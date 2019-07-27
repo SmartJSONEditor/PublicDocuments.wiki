@@ -1,5 +1,13 @@
 ## Version 1.4.6 (Not Released Yet)
 
+** Fixed Relative JSON Path for nested arrays
+- Relative and absolute indexes are correctly generated in JSON Path relative, allowing for nested arrays example: ($.list[*].subjectLines[2][5][*].item).
+- You can apply Smart Value Transformer on SmartArray instance and have its child items override its generic value via JSON Path relative/absolute value transformer.
+
+** Apply/Render All Value Transformers
+- Added render option to Value Transformer edit menu.
+- Will remove cached value and apply generated transformer value as original editable value and remove all applied transformers.
+
 **Export to embedded .json file upon saving toggle**
 - Any model node can be rendered and stored in document container as {project identifier}.json file upon save action. This allows more dynamic SwiftUI previews being all stored in single document and referenced in Xcode Project allowing to use value transformers to dynamically change SwiftUI previews. Just store Single document inside Xcode project and reference single .json files via document container folder.
 - Added toggle to Export to .json file on models

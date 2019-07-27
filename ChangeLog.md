@@ -1,7 +1,7 @@
 ## Version 1.4.6 (Not Released Yet)
 
 **Fixed Relative JSON Path for nested arrays**
-- Relative and absolute indexes are correctly generated in JSON Path relative, allowing for nested arrays example: ($.list[*].subjectLines[2][5][*].item).
+- Relative and absolute indexes are correctly generated in JSON Path relative, allowing for nested arrays example: ($.list[\*].subjectLines[2][5][\*].item).
 - You can apply Smart Value Transformer on SmartArray instance and have its child items override its generic value via JSON Path relative/absolute value transformer.
 
 **Apply/Render All Value Transformers**

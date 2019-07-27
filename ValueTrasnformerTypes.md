@@ -2,7 +2,7 @@
 
 Smart JSON Editor offers currently 3 types of JSON value generate/transform:
 
-1. Smart Objects / Value (For Smart Objects)
+1. Smart Objects / Value (For Smart Objects children)
 2. JSON Path Relative (For API Responses)
 3. JSON Path Absolute (For API Responses)
 

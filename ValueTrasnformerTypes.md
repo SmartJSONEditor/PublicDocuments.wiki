@@ -11,7 +11,7 @@ Smart JSON Editor offers currently 3 types of JSON value generate/transform:
 To create a testing JSON structure, use combination of **Smart Objects + Smart Objects / Value Value transformer**.
 
 **Advantages**:
-- Renaming of Smart Object keys do not break references
+- **Renaming of Smart Object keys do not break references**
 - Transformers are automatically treated as Relative and affects all Smart Object shared copies automatically.
 
 > Use mainly with combo of Smart Objects

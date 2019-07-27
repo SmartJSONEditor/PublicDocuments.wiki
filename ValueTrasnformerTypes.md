@@ -20,6 +20,9 @@ To create a testing JSON structure, use combination of **Smart Objects + Smart O
 
 To fetch API data responses and override all values upon JSON Relative Path, use JSON Path Relative. Use mainly on Arrays of Objects as all structure that has same relative JSON Path will be automatically affected by transformer.
 
+> Note JSON Path Relative transformers are generated upon relative JSON Path, and are not bounded directly with JsonNode, changing the node key will break reference.
+
+
 ## 3. JSON Path Absolute (For API Responses)
 
 Use in API Data responses or loaded JSON Files to override a single value. 

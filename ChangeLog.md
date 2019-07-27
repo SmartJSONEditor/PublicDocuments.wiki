@@ -21,7 +21,8 @@
 - Added option to re apply last used filters. Global and Project Node relative 10 history items added into Filter menu.
 
 **Value Transformers**
-- Added UUID generator
+- Added UUID generator (Generates Apple Swift UUID() values)
+- Added Array Index generator (Generates item position index of closes Array container)
 
 **Token Transformers**
 - Fixed issue with copy/paste functionality for tokens with recursive stacks of (sub tokens)

@@ -1,10 +1,10 @@
 ## Getting Started
 
 * [Getting Started](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Home)
-* * [Document User Interface](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Document-User-Interface)
-* * [Project Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Project-Document)
-* * [JSON Text Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/JSON-Text-Document)
-* * [Basic Editing](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Basic-Editing)
+* [Document User Interface](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Document-User-Interface)
+* [Project Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Project-Document)
+* [JSON Text Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/JSON-Text-Document)
+* [Basic Editing](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Basic-Editing)
 
 ## Support
 

@@ -25,13 +25,13 @@ To fetch API data responses and override all values upon JSON Relative Path, use
 Use in API Data responses or loaded JSON Files to override a single value. 
 
 
-### Value Transformers importance
+### Value Transformers precedence
 
 You can have associated all 3 types of transformers at time, however in UI and during execution only single value transformer will be used. 
 
 The importance is as follows.
 
-1. JSON Path Absolute
+1. JSON Path Absolute (Will override any previously assigned transformer)
 2. JSON Path Relative
 3. Smart Objects / Value 
 

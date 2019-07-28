@@ -1,5 +1,9 @@
 # Download Public Beta 
 
+[Smart JSON Editor Beta(1)](https://s3.amazonaws.com/smartjsoneditor.com/Notarized+Apps/SmartJSONEditorID-1.4.5.1.zip)
+* Apple Notarized
+* Beta expires 9/1/2019 September 1st 2019
+
 # Changes
 
 ### 1. Fixed Relative JSON Path for nested arrays

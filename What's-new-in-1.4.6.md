@@ -13,3 +13,8 @@ Relative JSON Path is fixed and works with nested arrays. Relative array items [
 2. **JSON Path Relative Transformer**: applied on item at index, will affect all items on relative json path.
 3. **JSON Path Absolute Transformer**: applied on item at index, will affect just single item.
 
+### Apply/Render All Value Transformers
+<a href='https://cl.ly/4e7b7ca397ff' target='_blank'><img src='https://cl.ly/4e7b7ca397ff/Screen%2520Recording%25202019-07-28%2520at%252013.12.gif' style='display: block;height: auto;width: 100%;'/></a>
+
+Use "Apply/Render All Value Transformers" menu option from any transformer to bake and render current value into original value. 
+

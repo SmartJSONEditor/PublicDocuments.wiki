@@ -4,3 +4,4 @@
 
 **Fixed Relative JSON Path for nested arrays**
 <a href='https://cl.ly/b18ef382393d' target='_blank'><img src='https://cl.ly/b18ef382393d/Screen%2520Recording%25202019-07-28%2520at%252012.50.gif' style='display: block;height: auto;width: 100%;'/></a>
+Relative JSON Path is fixed and works with nested arrays. Relative array items [*] and absolute positions[index] are taken in account when filtering.

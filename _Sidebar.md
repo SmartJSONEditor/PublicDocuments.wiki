@@ -6,6 +6,10 @@
 * [JSON Text Document](https://github.com/SmartJSONEditor/PublicDocuments/wiki/JSON-Text-Document)
 * [Basic Editing](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Basic-Editing)
 
+## Enhancement/Bug reporting
+
+* [Create Ticket](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Bug-and-Enhancement-reporting)
+
 ## Support
 
 * [Whats New In 1.4.6](https://github.com/SmartJSONEditor/PublicDocuments/wiki/What's-new-in-1.4.6)

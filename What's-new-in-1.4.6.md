@@ -4,7 +4,7 @@
 * Apple Notarized
 * Beta expires 9/1/2019 September 1st 2019
 
-# Changes
+# Highlighted Features
 
 ### 1. Fixed Relative JSON Path for nested arrays
 <a href='https://cl.ly/b18ef382393d' target='_blank'><img src='https://cl.ly/b18ef382393d/Screen%2520Recording%25202019-07-28%2520at%252012.50.gif' style='display: block;height: auto;width: 100%;'/></a>
@@ -28,3 +28,7 @@ To use with new Xcode 11 SwiftUI Previews, you can extend SwiftUI previews with 
 
 ### 5. Additional JSON Type icons & text size for outline
 <a href='https://cl.ly/d37fdb442f8f' target='_blank'><img src='https://cl.ly/d37fdb442f8f/Screen%2520Recording%25202019-07-28%2520at%252013.25.gif' style='display: block;height: auto;width: 100%;'/></a>
+
+**Full change list**
+[Change Log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ChangeLog)
+

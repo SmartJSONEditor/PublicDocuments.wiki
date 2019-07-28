@@ -7,5 +7,5 @@
 Relative JSON Path is fixed and works with nested arrays. Relative array items [\*] and absolute positions[index] are taken in account when filtering. ($.list[\*].person.tags[3][\*].test)
 
 **Smart Arrays items allows JSON Path Relative & JSON Path Absolute transformers**
-
+<a href='https://cl.ly/49dda8a78aec' target='_blank'><img src='https://cl.ly/49dda8a78aec/Screen%2520Recording%25202019-07-28%2520at%252013.02.gif' style='display: block;height: auto;width: 100%;'/></a>
 

@@ -37,6 +37,7 @@
 
 **Additionally**
 - You can double click on Project node image to force switch selection on editing panel of already selected project node.
+- <Pro> main menu will display remaining time for next Purchase Remainder display.
 
 ## Version 1.4.5
 **JSON Text Preview**

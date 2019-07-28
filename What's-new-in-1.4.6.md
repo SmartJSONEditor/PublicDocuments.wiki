@@ -9,3 +9,7 @@ Relative JSON Path is fixed and works with nested arrays. Relative array items [
 **Smart Arrays items allows JSON Path Relative & JSON Path Absolute transformers**
 <a href='https://cl.ly/49dda8a78aec' target='_blank'><img src='https://cl.ly/49dda8a78aec/Screen%2520Recording%25202019-07-28%2520at%252013.02.gif' style='display: block;height: auto;width: 100%;'/></a>
 
+1. Smart Object Value Transformer: applied on SmartArray object, will affect and modify all items in array.
+2. JSON Path Relative Transformer: applied on item at index, will affect all items on relative json path.
+3. JSON Path Absolute Transformer: applied on item at index, will affect just single item.
+

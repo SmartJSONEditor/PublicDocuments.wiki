@@ -8,7 +8,7 @@
 
 ## Enhancement/Bug reporting
 
-* [Create Ticket](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Bug-and-Enhancement-reporting)
+* [Create Ticket](https://github.com/SmartJSONEditor/PublicDocuments/issues)
 
 ## Support
 

@@ -18,3 +18,7 @@ Relative JSON Path is fixed and works with nested arrays. Relative array items [
 
 Use "Apply/Render All Value Transformers" menu option from any transformer to bake and render current value into original value. 
 
+### Export to embedded .json file upon saving toggle
+To use with new Xcode 11 SwiftUI Previews, you can extend SwiftUI previews with really dynamic values. When enabled on Project Model node, application will render static .json file inside document container folder. Smart JSON Editor document can be embedded inside Xcode 11 project as Development asset, and you can access rendered .json files directly from document folder. Every time you modify json structure in Smart JSON Editor and save, Xcode will detect the change and re-render your current Swift UI preview. You can extend this to really dynamic approach with smart objects and data generation.
+
+

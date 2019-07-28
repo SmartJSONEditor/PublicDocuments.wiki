@@ -8,6 +8,7 @@
 
 ## Support
 
+* [Whats New In 1.4.6](https://github.com/SmartJSONEditor/PublicDocuments/wiki/What's-new-in-1.4.6)
 * [Change Log](https://github.com/SmartJSONEditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/SmartJSONEditor/PublicDocuments/wiki/Credits)

@@ -1,7 +1,7 @@
 # Download Public Beta 
 
-[Smart JSON Editor Beta(1)](https://s3.amazonaws.com/smartjsoneditor.com/Notarized+Apps/SmartJSONEditorID-1.4.5.1.zip)
-* Version 1.4.5.1 (30)
+[Smart JSON Editor Beta(2)](https://s3.amazonaws.com/smartjsoneditor.com/Notarized+Apps/SmartJSONEditorID-1.4.5.2.zip)
+* Version 1.4.5.2 (30)
 * Apple Notarized
 * Beta expires 9/1/2019 September 1st 2019
 
